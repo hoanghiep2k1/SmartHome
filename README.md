@@ -5,12 +5,12 @@ A console-based smart home simulation system built using Object-Oriented Program
 
 ## Project Structure
 SmartHome/
-│── main.cpp
-│── Device.h
-│── Light.h
-│── AirConditioner.h
-│── Camera.h
-│── SmartController.h
+- main.cpp\
+- Device.h
+- Light.h
+- AirConditioner.h
+- Camera.h
+- SmartController.h
 
 ## Features
 - Control multiple smart devices (Light, Air Conditioner, Camera)
