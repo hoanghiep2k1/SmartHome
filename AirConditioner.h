@@ -11,6 +11,6 @@ public:
     }
 
     void displayStatus() override {
-        cout << name << (status ? "On" : "Off") << "Temperature: " << temperature << "°C" << endl;
+        cout << (status ? " On" : " Off") << " Temperature: " << temperature << "°C" << endl;
     }
 };

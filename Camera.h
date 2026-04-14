@@ -1,12 +1,10 @@
 #include "Device.h"
 
 class Camera : public Device {
-private:
-    bool recording;
 public:
-    Camera(string name) : Device(name), recording(0) {}
+    Camera(string name) : Device(name) {}
 
     void displayStatus() override {
-        cout << name << (status ? "On" : "Off") << "Recording: " << recording << endl;
+        cout << (status ? " On" : " Off") << endl;
     }
 };
