@@ -22,8 +22,10 @@ class Controller {
         }
 
         void displayAllStatus() {
+            int i = 0;
+            cout  << "\n====Device List====" << endl;
             for (auto device : devices) {
-                cout << device->getName() << ": ";
+                cout << i++ << ". " << device->getName() << ": ";
                 device->displayStatus();
             }
         }
@@ -34,6 +36,24 @@ class Controller {
             }
             return nullptr;
         }
+
+        void turnOnDevice(int index) {
+            if (index >= 0 && index < devices.size()) {
+                devices[index]->turnOn();
+            }
+            else {
+                cout << "Invalid device index." << endl;
+            }
+        }
+
+        void turnOffDevice(int index) {
+            if (index >= 0 && index < devices.size()) {
+                devices[index]->turnOff();
+            }
+            else {
+                cout << "Invalid device index." << endl;
+            }
+        }   
 
         ~Controller() {
             for (auto device : devices) {
